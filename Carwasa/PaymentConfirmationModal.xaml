@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Carwasa.PaymentConfirmationModal"
+             BackgroundColor="Transparent"
+             Shell.NavBarIsVisible="False">
+
+    <Grid>
+        <!-- Dimmed backdrop -->
+        <BoxView Color="#80000000">
+            <BoxView.GestureRecognizers>
+                <TapGestureRecognizer Tapped="OnBackdropTapped"/>
+            </BoxView.GestureRecognizers>
+        </BoxView>
+
+        <!-- Modal Card -->
+        <Border BackgroundColor="White"
+                StrokeShape="RoundRectangle 20"
+                Stroke="Transparent"
+                Padding="28,28"
+                Margin="24,0"
+                VerticalOptions="Center"
+                HorizontalOptions="Fill">
+
+            <VerticalStackLayout Spacing="22">
+
+                <Label Text="Do you want to proceed with payment?"
+                       FontSize="16"
+                       FontAttributes="Bold"
+                       HorizontalTextAlignment="Center"
+                       TextColor="#333333"/>
+
+                <!-- Amount Display -->
+                <VerticalStackLayout HorizontalOptions="Center" Spacing="4">
+                    <Label Text="AMOUNT"
+                           FontSize="13"
+                           FontAttributes="Bold"
+                           TextColor="#888888"
+                           HorizontalOptions="Center"/>
+                    <Label x:Name="AmountLabel"
+                           Text="₱ 200.00"
+                           FontSize="36"
+                           FontAttributes="Bold"
+                           TextColor="#00AEEF"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+
+                <!-- Loading State (hidden by default) -->
+                <VerticalStackLayout x:Name="LoadingView"
+                                     IsVisible="False"
+                                     Spacing="10"
+                                     HorizontalOptions="Center">
+                    <ActivityIndicator IsRunning="True"
+                                       Color="#00AEEF"
+                                       WidthRequest="40"
+                                       HeightRequest="40"
+                                       HorizontalOptions="Center"/>
+                    <Label Text="Sending OTP to your email…"
+                           FontSize="13"
+                           TextColor="#555555"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+
+                <!-- Action Buttons -->
+                <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+                    <Button x:Name="CancelButton"
+                            Grid.Column="0"
+                            Text="Cancel"
+                            BackgroundColor="White"
+                            TextColor="#00AEEF"
+                            BorderColor="#00AEEF"
+                            BorderWidth="1.5"
+                            CornerRadius="24"
+                            HeightRequest="48"
+                            FontAttributes="Bold"
+                            FontSize="15"
+                            Clicked="OnCancelClicked"/>
+
+                    <Button x:Name="ProceedButton"
+                            Grid.Column="1"
+                            Text="Proceed"
+                            BackgroundColor="#00AEEF"
+                            TextColor="White"
+                            CornerRadius="24"
+                            HeightRequest="48"
+                            FontAttributes="Bold"
+                            FontSize="15"
+                            Clicked="OnProceedClicked"/>
+                </Grid>
+
+            </VerticalStackLayout>
+        </Border>
+    </Grid>
+</ContentPage>

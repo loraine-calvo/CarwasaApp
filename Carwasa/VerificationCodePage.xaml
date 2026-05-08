@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Carwasa.VerificationCodePage"
+             Title="Verify Code"
+             BackgroundColor="White">
+    <Grid>
+        <ScrollView>
+            <VerticalStackLayout Padding="20" Spacing="20" VerticalOptions="CenterAndExpand">
+                <Label Text="Enter Verification Code"
+                       FontSize="24" FontAttributes="Bold" HorizontalOptions="Center" />
+                <Label x:Name="EmailLabel" Text="Code sent to ..."
+                       FontSize="16" TextColor="Gray" HorizontalOptions="Center" />
+                <HorizontalStackLayout HorizontalOptions="Center" Spacing="8">
+                    <Entry x:Name="Code1" MaxLength="1" Keyboard="Numeric"
+                           WidthRequest="45" HeightRequest="55" FontSize="24" FontAttributes="Bold"
+                           HorizontalTextAlignment="Center" TextChanged="OnCodeChanged" />
+                    <Entry x:Name="Code2" MaxLength="1" Keyboard="Numeric"
+                           WidthRequest="45" HeightRequest="55" FontSize="24" FontAttributes="Bold"
+                           HorizontalTextAlignment="Center" TextChanged="OnCodeChanged" />
+                    <Entry x:Name="Code3" MaxLength="1" Keyboard="Numeric"
+                           WidthRequest="45" HeightRequest="55" FontSize="24" FontAttributes="Bold"
+                           HorizontalTextAlignment="Center" TextChanged="OnCodeChanged" />
+                    <Entry x:Name="Code4" MaxLength="1" Keyboard="Numeric"
+                           WidthRequest="45" HeightRequest="55" FontSize="24" FontAttributes="Bold"
+                           HorizontalTextAlignment="Center" TextChanged="OnCodeChanged" />
+                    <Entry x:Name="Code5" MaxLength="1" Keyboard="Numeric"
+                           WidthRequest="45" HeightRequest="55" FontSize="24" FontAttributes="Bold"
+                           HorizontalTextAlignment="Center" TextChanged="OnCodeChanged" />
+                    <Entry x:Name="Code6" MaxLength="1" Keyboard="Numeric"
+                           WidthRequest="45" HeightRequest="55" FontSize="24" FontAttributes="Bold"
+                           HorizontalTextAlignment="Center" TextChanged="OnCodeChanged" />
+                </HorizontalStackLayout>
+                <Label x:Name="ErrorLabel" TextColor="Red" FontSize="14"
+                       HorizontalOptions="Center" IsVisible="False" />
+                <Button x:Name="VerifyButton" Text="Verify" Clicked="OnVerifyClicked"
+                        HeightRequest="50" BackgroundColor="#00AEEF"
+                        TextColor="White" FontAttributes="Bold" />
+                <Button Text="Resend Code" Clicked="OnResendCodeClicked"
+                        BackgroundColor="Transparent" TextColor="#00AEEF" FontSize="14" />
+            </VerticalStackLayout>
+        </ScrollView>
+        <Grid x:Name="LoadingOverlay" IsVisible="False" BackgroundColor="#80000000">
+            <ActivityIndicator x:Name="LoadingSpinner" IsRunning="False" Color="White"
+                               VerticalOptions="Center" HorizontalOptions="Center"
+                               WidthRequest="50" HeightRequest="50" />
+        </Grid>
+    </Grid>
+</ContentPage>

@@ -1,0 +1,169 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net9.0-maccatalyst
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Carwasa
+build_property.ProjectDir = C:\Users\CLienT\Documents\Carwasa\Carwasa\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/ChangePasswordPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.ChangePasswordPage.xaml
+build_metadata.AdditionalFiles.TargetPath = ChangePasswordPage.xaml
+build_metadata.AdditionalFiles.RelativePath = ChangePasswordPage.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/CreateNewPasswordPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.CreateNewPasswordPage.xaml
+build_metadata.AdditionalFiles.TargetPath = CreateNewPasswordPage.xaml
+build_metadata.AdditionalFiles.RelativePath = CreateNewPasswordPage.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/DisconnectionSettingsPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.DisconnectionSettingsPage.xaml
+build_metadata.AdditionalFiles.TargetPath = DisconnectionSettingsPage.xaml
+build_metadata.AdditionalFiles.RelativePath = DisconnectionSettingsPage.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/FlyoutMenuComponent.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.FlyoutMenuComponent.xaml
+build_metadata.AdditionalFiles.TargetPath = FlyoutMenuComponent.xaml
+build_metadata.AdditionalFiles.RelativePath = FlyoutMenuComponent.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/ForgotPasswordPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.ForgotPasswordPage.xaml
+build_metadata.AdditionalFiles.TargetPath = ForgotPasswordPage.xaml
+build_metadata.AdditionalFiles.RelativePath = ForgotPasswordPage.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/HistoryPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.HistoryPage.xaml
+build_metadata.AdditionalFiles.TargetPath = HistoryPage.xaml
+build_metadata.AdditionalFiles.RelativePath = HistoryPage.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/NotificationPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.NotificationPage.xaml
+build_metadata.AdditionalFiles.TargetPath = NotificationPage.xaml
+build_metadata.AdditionalFiles.RelativePath = NotificationPage.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/OnboardingPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.OnboardingPage.xaml
+build_metadata.AdditionalFiles.TargetPath = OnboardingPage.xaml
+build_metadata.AdditionalFiles.RelativePath = OnboardingPage.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/OtpModal.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.OtpModal.xaml
+build_metadata.AdditionalFiles.TargetPath = OtpModal.xaml
+build_metadata.AdditionalFiles.RelativePath = OtpModal.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/PaymentConfirmationModal.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.PaymentConfirmationModal.xaml
+build_metadata.AdditionalFiles.TargetPath = PaymentConfirmationModal.xaml
+build_metadata.AdditionalFiles.RelativePath = PaymentConfirmationModal.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/PaymentReciept.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.PaymentReciept.xaml
+build_metadata.AdditionalFiles.TargetPath = PaymentReciept.xaml
+build_metadata.AdditionalFiles.RelativePath = PaymentReciept.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/ProfilePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.ProfilePage.xaml
+build_metadata.AdditionalFiles.TargetPath = ProfilePage.xaml
+build_metadata.AdditionalFiles.RelativePath = ProfilePage.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/RegisterPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.RegisterPage.xaml
+build_metadata.AdditionalFiles.TargetPath = RegisterPage.xaml
+build_metadata.AdditionalFiles.RelativePath = RegisterPage.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/SettingsPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.SettingsPage.xaml
+build_metadata.AdditionalFiles.TargetPath = SettingsPage.xaml
+build_metadata.AdditionalFiles.RelativePath = SettingsPage.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/SignInPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.SignInPage.xaml
+build_metadata.AdditionalFiles.TargetPath = SignInPage.xaml
+build_metadata.AdditionalFiles.RelativePath = SignInPage.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/SplashPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.SplashPage.xaml
+build_metadata.AdditionalFiles.TargetPath = SplashPage.xaml
+build_metadata.AdditionalFiles.RelativePath = SplashPage.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/Usage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.Usage.xaml
+build_metadata.AdditionalFiles.TargetPath = Usage.xaml
+build_metadata.AdditionalFiles.RelativePath = Usage.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/VerificationCodePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.VerificationCodePage.xaml
+build_metadata.AdditionalFiles.TargetPath = VerificationCodePage.xaml
+build_metadata.AdditionalFiles.RelativePath = VerificationCodePage.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/VerifyCodePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.VerifyCodePage.xaml
+build_metadata.AdditionalFiles.TargetPath = VerifyCodePage.xaml
+build_metadata.AdditionalFiles.RelativePath = VerifyCodePage.xaml
+
+[C:/Users/CLienT/Documents/Carwasa/Carwasa/VerifyingModal.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Carwasa.VerifyingModal.xaml
+build_metadata.AdditionalFiles.TargetPath = VerifyingModal.xaml
+build_metadata.AdditionalFiles.RelativePath = VerifyingModal.xaml

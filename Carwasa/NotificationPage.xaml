@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Carwasa.NotificationPage"
+             BackgroundColor="White"
+             Shell.NavBarIsVisible="False">
+
+    <Grid RowDefinitions="Auto, *, Auto">
+
+        <!-- HEADER -->
+        <Border Grid.Row="0"
+                BackgroundColor="#00AEEF"
+                HeightRequest="110"
+                StrokeThickness="0"
+                StrokeShape="RoundRectangle 0,0,30,30">
+            <Grid ColumnDefinitions="Auto, *, Auto"
+                  Padding="20,40,20,10"
+                  VerticalOptions="Fill">
+
+                <Label Grid.Column="0"
+                       Text="‹"
+                       TextColor="White"
+                       FontSize="36"
+                       FontAttributes="Bold"
+                       VerticalOptions="Center"
+                       HorizontalOptions="Start"
+                       Margin="0,-4,0,0">
+                    <Label.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnBackTapped"/>
+                    </Label.GestureRecognizers>
+                </Label>
+
+                <Label Grid.Column="1"
+                       Text="Notifications"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"
+                       TextColor="White"
+                       FontSize="22"
+                       FontAttributes="Bold"/>
+
+                <VerticalStackLayout Grid.Column="2"
+                                     VerticalOptions="Center"
+                                     HorizontalOptions="End"
+                                     Spacing="5">
+                    <BoxView WidthRequest="25" HeightRequest="3" Color="White" CornerRadius="2"/>
+                    <BoxView WidthRequest="25" HeightRequest="3" Color="White" CornerRadius="2"/>
+                    <BoxView WidthRequest="25" HeightRequest="3" Color="White" CornerRadius="2"/>
+                    <VerticalStackLayout.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnMenuTapped"/>
+                    </VerticalStackLayout.GestureRecognizers>
+                </VerticalStackLayout>
+
+            </Grid>
+        </Border>
+
+        <!-- NOTIFICATIONS LIST -->
+        <ScrollView Grid.Row="1" Padding="16,16,16,8"
+                    VerticalScrollBarVisibility="Never">
+            <VerticalStackLayout Spacing="12">
+
+                <!-- Notification Alert Button -->
+                <Border StrokeShape="RoundRectangle 12"
+                        Stroke="#00AEEF"
+                        StrokeThickness="1.5"
+                        BackgroundColor="#E8F7FD"
+                        Padding="14,12">
+                    <Grid ColumnDefinitions="*, Auto">
+                        <Label Grid.Column="0"
+                               Text="🔔  Notification Alert Settings"
+                               FontSize="14"
+                               FontAttributes="Bold"
+                               TextColor="#00AEEF"
+                               VerticalOptions="Center"/>
+                        <Label Grid.Column="1"
+                               Text="›"
+                               FontSize="22"
+                               TextColor="#00AEEF"
+                               VerticalOptions="Center"/>
+                    </Grid>
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnNotificationAlertTapped"/>
+                    </Border.GestureRecognizers>
+                </Border>
+
+                <!-- Notification Items -->
+                <Border StrokeShape="RoundRectangle 16"
+                        Stroke="#00AEEF"
+                        StrokeThickness="1"
+                        BackgroundColor="White"
+                        Padding="14,12">
+                    <Grid ColumnDefinitions="Auto, *" ColumnSpacing="12">
+                        <Image Grid.Column="0"
+                               Source="ic_notification.png"
+                               HeightRequest="32" WidthRequest="32"
+                               VerticalOptions="Center"/>
+                        <Label Grid.Column="1"
+                               Text="Payment received! Thank you for settling your CARWASA bill. Your service will continue without interruption."
+                               FontSize="13" TextColor="#333333" LineHeight="1.4"/>
+                    </Grid>
+                </Border>
+
+                <Border StrokeShape="RoundRectangle 16"
+                        Stroke="#00AEEF"
+                        StrokeThickness="1"
+                        BackgroundColor="White"
+                        Padding="14,12">
+                    <Grid ColumnDefinitions="Auto, *" ColumnSpacing="12">
+                        <Image Grid.Column="0"
+                               Source="ic_notification.png"
+                               HeightRequest="32" WidthRequest="32"
+                               VerticalOptions="Center"/>
+                        <Label Grid.Column="1"
+                               Text="Reminder: Your CARWASA water bill is nearing its due date. Don't wait — settle your payment today!"
+                               FontSize="13" TextColor="#333333" LineHeight="1.4"/>
+                    </Grid>
+                </Border>
+
+                <Border StrokeShape="RoundRectangle 16"
+                        Stroke="#00AEEF"
+                        StrokeThickness="1"
+                        BackgroundColor="White"
+                        Padding="14,12">
+                    <Grid ColumnDefinitions="Auto, *" ColumnSpacing="12">
+                        <Image Grid.Column="0"
+                               Source="ic_notification.png"
+                               HeightRequest="32" WidthRequest="32"
+                               VerticalOptions="Center"/>
+                        <Label Grid.Column="1"
+                               Text="Reminder: Your CARWASA water bill is nearing its due date. Don't wait — settle your payment today!"
+                               FontSize="13" TextColor="#333333" LineHeight="1.4"/>
+                    </Grid>
+                </Border>
+
+                <Border StrokeShape="RoundRectangle 16"
+                        Stroke="#00AEEF"
+                        StrokeThickness="1"
+                        BackgroundColor="White"
+                        Padding="14,12">
+                    <Grid ColumnDefinitions="Auto, *" ColumnSpacing="12">
+                        <Image Grid.Column="0"
+                               Source="ic_notification.png"
+                               HeightRequest="32" WidthRequest="32"
+                               VerticalOptions="Center"/>
+                        <Label Grid.Column="1"
+                               Text="Payment received! Thank you for settling your CARWASA bill. Your service will continue without interruption."
+                               FontSize="13" TextColor="#333333" LineHeight="1.4"/>
+                    </Grid>
+                </Border>
+
+                <Border StrokeShape="RoundRectangle 16"
+                        Stroke="#00AEEF"
+                        StrokeThickness="1"
+                        BackgroundColor="White"
+                        Padding="14,12">
+                    <Grid ColumnDefinitions="Auto, *" ColumnSpacing="12">
+                        <Image Grid.Column="0"
+                               Source="ic_notification.png"
+                               HeightRequest="32" WidthRequest="32"
+                               VerticalOptions="Center"/>
+                        <Label Grid.Column="1"
+                               Text="Final reminder! Your CARWASA bill is due soon. Make your payment now to avoid service disruption."
+                               FontSize="13" TextColor="#333333" LineHeight="1.4"/>
+                    </Grid>
+                </Border>
+
+                <Border StrokeShape="RoundRectangle 16"
+                        Stroke="#00AEEF"
+                        StrokeThickness="1"
+                        BackgroundColor="White"
+                        Padding="14,12">
+                    <Grid ColumnDefinitions="Auto, *" ColumnSpacing="12">
+                        <Image Grid.Column="0"
+                               Source="ic_notification.png"
+                               HeightRequest="32" WidthRequest="32"
+                               VerticalOptions="Center"/>
+                        <Label Grid.Column="1"
+                               Text="Payment received! Thank you for settling your CARWASA bill. Your service will continue without interruption."
+                               FontSize="13" TextColor="#333333" LineHeight="1.4"/>
+                    </Grid>
+                </Border>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- BOTTOM TAB BAR -->
+        <Border Grid.Row="2"
+                HeightRequest="70"
+                BackgroundColor="White"
+                StrokeThickness="1"
+                Stroke="#EEEEEE">
+            <Grid ColumnDefinitions="*, *, *, *">
+
+                <VerticalStackLayout Grid.Column="0" VerticalOptions="Center"
+                                     HorizontalOptions="Center" Spacing="3" Padding="0,8">
+                    <Image Source="ic_home.png" HeightRequest="24" WidthRequest="24" HorizontalOptions="Center"/>
+                    <Label x:Name="LabelHome" Text="Home" HorizontalOptions="Center"
+                           TextColor="#888888" FontSize="10"/>
+                    <VerticalStackLayout.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnTabTapped" CommandParameter="Home"/>
+                    </VerticalStackLayout.GestureRecognizers>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Grid.Column="1" VerticalOptions="Center"
+                                     HorizontalOptions="Center" Spacing="3" Padding="0,8">
+                    <Image Source="ic_usage.png" HeightRequest="24" WidthRequest="24" HorizontalOptions="Center"/>
+                    <Label x:Name="LabelUsage" Text="Usage" HorizontalOptions="Center"
+                           TextColor="#888888" FontSize="10"/>
+                    <VerticalStackLayout.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnTabTapped" CommandParameter="Usage"/>
+                    </VerticalStackLayout.GestureRecognizers>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Grid.Column="2" VerticalOptions="Center"
+                                     HorizontalOptions="Center" Spacing="3" Padding="0,8">
+                    <Image Source="ic_history.png" HeightRequest="24" WidthRequest="24" HorizontalOptions="Center"/>
+                    <Label x:Name="LabelHistory" Text="History" HorizontalOptions="Center"
+                           TextColor="#888888" FontSize="10"/>
+                    <VerticalStackLayout.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnTabTapped" CommandParameter="History"/>
+                    </VerticalStackLayout.GestureRecognizers>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Grid.Column="3" VerticalOptions="Center"
+                                     HorizontalOptions="Center" Spacing="3" Padding="0,8">
+                    <Image Source="ic_services.png" HeightRequest="24" WidthRequest="24" HorizontalOptions="Center"/>
+                    <Label x:Name="LabelServices" Text="Services" HorizontalOptions="Center"
+                           TextColor="#888888" FontSize="10"/>
+                    <VerticalStackLayout.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnTabTapped" CommandParameter="Services"/>
+                    </VerticalStackLayout.GestureRecognizers>
+                </VerticalStackLayout>
+
+            </Grid>
+        </Border>
+
+        <!-- ── NOTIFICATION ALERT OVERLAY ─────────────────────────── -->
+        <Grid x:Name="AlertOverlay"
+              Grid.Row="0" Grid.RowSpan="3"
+              IsVisible="False"
+              BackgroundColor="#80000000">
+            <BoxView BackgroundColor="Transparent">
+                <BoxView.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnAlertOverlayTapped"/>
+                </BoxView.GestureRecognizers>
+            </BoxView>
+
+            <Border x:Name="AlertPanel"
+                    BackgroundColor="White"
+                    StrokeThickness="0"
+                    StrokeShape="RoundRectangle 24,24,0,0"
+                    VerticalOptions="End"
+                    TranslationY="400">
+                <VerticalStackLayout Padding="24,20,24,36" Spacing="0">
+
+                    <!-- Handle bar -->
+                    <BoxView WidthRequest="40" HeightRequest="4"
+                             BackgroundColor="#DDDDDD" CornerRadius="2"
+                             HorizontalOptions="Center" Margin="0,0,0,20"/>
+
+                    <!-- Title -->
+                    <Label Text="Notification Alert"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           TextColor="#333333"
+                           Margin="0,0,0,20"/>
+
+                    <!-- 1 Day Option -->
+                    <Border StrokeShape="RoundRectangle 10"
+                            Stroke="#E0E0E0"
+                            StrokeThickness="1"
+                            BackgroundColor="White"
+                            Padding="16,14"
+                            Margin="0,0,0,10">
+                        <Grid ColumnDefinitions="*, Auto">
+                            <Label Grid.Column="0"
+                                   Text="1 Day"
+                                   FontSize="15"
+                                   TextColor="#333333"
+                                   VerticalOptions="Center"/>
+                            <Border Grid.Column="1"
+                                    x:Name="Radio1Day"
+                                    StrokeShape="Ellipse"
+                                    Stroke="#00AEEF"
+                                    StrokeThickness="2"
+                                    BackgroundColor="Transparent"
+                                    HeightRequest="22" WidthRequest="22"
+                                    VerticalOptions="Center"/>
+                        </Grid>
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnAlertOptionTapped" CommandParameter="1"/>
+                        </Border.GestureRecognizers>
+                    </Border>
+
+                    <!-- 3 Days Option -->
+                    <Border StrokeShape="RoundRectangle 10"
+                            Stroke="#E0E0E0"
+                            StrokeThickness="1"
+                            BackgroundColor="White"
+                            Padding="16,14"
+                            Margin="0,0,0,10">
+                        <Grid ColumnDefinitions="*, Auto">
+                            <Label Grid.Column="0"
+                                   Text="3 Days"
+                                   FontSize="15"
+                                   TextColor="#333333"
+                                   VerticalOptions="Center"/>
+                            <Border Grid.Column="1"
+                                    x:Name="Radio3Days"
+                                    StrokeShape="Ellipse"
+                                    Stroke="#00AEEF"
+                                    StrokeThickness="2"
+                                    BackgroundColor="Transparent"
+                                    HeightRequest="22" WidthRequest="22"
+                                    VerticalOptions="Center"/>
+                        </Grid>
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnAlertOptionTapped" CommandParameter="3"/>
+                        </Border.GestureRecognizers>
+                    </Border>
+
+                    <!-- 7 Days Option -->
+                    <Border StrokeShape="RoundRectangle 10"
+                            Stroke="#E0E0E0"
+                            StrokeThickness="1"
+                            BackgroundColor="White"
+                            Padding="16,14"
+                            Margin="0,0,0,24">
+                        <Grid ColumnDefinitions="*, Auto">
+                            <Label Grid.Column="0"
+                                   Text="7 Days"
+                                   FontSize="15"
+                                   TextColor="#333333"
+                                   VerticalOptions="Center"/>
+                            <Border Grid.Column="1"
+                                    x:Name="Radio7Days"
+                                    StrokeShape="Ellipse"
+                                    Stroke="#00AEEF"
+                                    StrokeThickness="2"
+                                    BackgroundColor="Transparent"
+                                    HeightRequest="22" WidthRequest="22"
+                                    VerticalOptions="Center"/>
+                        </Grid>
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnAlertOptionTapped" CommandParameter="7"/>
+                        </Border.GestureRecognizers>
+                    </Border>
+
+                    <!-- Save Changes Button -->
+                    <Button Text="Save Changes"
+                            BackgroundColor="#00AEEF"
+                            TextColor="White"
+                            FontSize="16"
+                            FontAttributes="Bold"
+                            CornerRadius="25"
+                            HeightRequest="52"
+                            Clicked="OnSaveAlertClicked"/>
+
+                </VerticalStackLayout>
+            </Border>
+        </Grid>
+
+        <!-- FLYOUT OVERLAY -->
+        <Grid x:Name="FlyoutOverlay"
+              Grid.Row="0" Grid.RowSpan="3"
+              IsVisible="False">
+
+            <BoxView BackgroundColor="#80000000">
+                <BoxView.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnOverlayTapped"/>
+                </BoxView.GestureRecognizers>
+            </BoxView>
+
+            <Border x:Name="FlyoutPanel"
+                    BackgroundColor="White"
+                    StrokeThickness="0"
+                    StrokeShape="RoundRectangle 20,0,0,20"
+                    HorizontalOptions="End"
+                    WidthRequest="270"
+                    TranslationX="270">
+
+                <VerticalStackLayout Padding="25,60,25,40" Spacing="0">
+
+                    <Border StrokeShape="Ellipse"
+                            StrokeThickness="0"
+                            BackgroundColor="#00AEEF"
+                            HeightRequest="80" WidthRequest="80"
+                            HorizontalOptions="Center"/>
+
+                    <Label x:Name="FlyoutUserNameLabel"
+                           Text=""
+                           FontAttributes="Bold"
+                           FontSize="16"
+                           TextColor="#111111"
+                           HorizontalOptions="Center"
+                           HorizontalTextAlignment="Center"
+                           Margin="0,16,0,4"/>
+
+                    <Label Text="View Profile"
+                           FontSize="13"
+                           TextColor="#00AEEF"
+                           HorizontalOptions="Center"
+                           Margin="0,0,0,24">
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnViewProfileTapped"/>
+                        </Label.GestureRecognizers>
+                    </Label>
+
+                    <BoxView HeightRequest="1" BackgroundColor="#E0E0E0" Margin="0,0,0,8"/>
+
+                    <Grid ColumnDefinitions="32, *" Padding="4,16" ColumnSpacing="14">
+                        <Image Grid.Column="0" Source="ic_settings.png"
+                               HeightRequest="22" WidthRequest="22" VerticalOptions="Center"/>
+                        <Label Grid.Column="1" Text="Settings"
+                               FontSize="15" TextColor="#222222" VerticalOptions="Center"/>
+                        <Grid.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnFlyoutSettingsTapped"/>
+                        </Grid.GestureRecognizers>
+                    </Grid>
+
+                    <BoxView HeightRequest="1" BackgroundColor="#F0F0F0" Margin="4,0"/>
+
+                    <Grid ColumnDefinitions="32, *" Padding="4,16" ColumnSpacing="14">
+                        <Image Grid.Column="0" Source="ic_logout.png"
+                               HeightRequest="22" WidthRequest="22" VerticalOptions="Center"/>
+                        <Label Grid.Column="1" Text="Logout"
+                               FontSize="15" TextColor="#222222" VerticalOptions="Center"/>
+                        <Grid.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnLogoutTapped"/>
+                        </Grid.GestureRecognizers>
+                    </Grid>
+
+                </VerticalStackLayout>
+            </Border>
+        </Grid>
+
+        <!-- LOGOUT DIALOG -->
+        <Grid x:Name="LogoutDialog"
+              Grid.Row="0" Grid.RowSpan="3"
+              IsVisible="False"
+              BackgroundColor="#80000000">
+
+            <Border StrokeShape="RoundRectangle 20"
+                    StrokeThickness="0"
+                    BackgroundColor="White"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    Padding="28,24"
+                    WidthRequest="300">
+                <VerticalStackLayout Spacing="22">
+                    <Label Text="Are you sure you want to logout?"
+                           FontSize="16" TextColor="#333333"
+                           HorizontalOptions="Center"
+                           HorizontalTextAlignment="Center"/>
+                    <Grid ColumnDefinitions="*, *" ColumnSpacing="12">
+                        <Button Grid.Column="0" Text="Cancel"
+                                BackgroundColor="Transparent"
+                                TextColor="#00AEEF"
+                                BorderColor="#00AEEF"
+                                BorderWidth="1.5"
+                                CornerRadius="20"
+                                HeightRequest="44"
+                                FontAttributes="Bold"
+                                Clicked="OnLogoutCancelTapped"/>
+                        <Button Grid.Column="1" Text="Continue"
+                                BackgroundColor="#00AEEF"
+                                TextColor="White"
+                                CornerRadius="20"
+                                HeightRequest="44"
+                                FontAttributes="Bold"
+                                Clicked="OnLogoutContinueTapped"/>
+                    </Grid>
+                </VerticalStackLayout>
+            </Border>
+
+        </Grid>
+
+    </Grid>
+</ContentPage>

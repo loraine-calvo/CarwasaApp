@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:local="clr-namespace:Carwasa"
+       x:Class="Carwasa.AppShell"
+       Shell.NavBarIsVisible="False"
+       Shell.FlyoutBehavior="Disabled">
+
+    <!-- Pages before login -->
+    <ShellContent Route="SplashPage" ContentTemplate="{DataTemplate local:SplashPage}" />
+    <ShellContent Route="OnboardingPage" ContentTemplate="{DataTemplate local:OnboardingPage}" />
+    <ShellContent Route="SignInPage" ContentTemplate="{DataTemplate local:SignInPage}" />
+    <ShellContent Route="RegisterPage" ContentTemplate="{DataTemplate local:RegisterPage}" />
+    <ShellContent Route="ForgotPasswordPage" ContentTemplate="{DataTemplate local:ForgotPasswordPage}" />
+
+    <!-- Main Page after successful login -->
+    <ShellContent Route="MainPage" ContentTemplate="{DataTemplate local:MainPage}" />
+    <ShellContent Route="UsagePage"
+              ContentTemplate="{DataTemplate local:Usage}"
+              Shell.NavBarIsVisible="False"/>
+
+</Shell>

@@ -1,0 +1,276 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Carwasa.RegisterPage"
+             BackgroundColor="White"
+             Shell.NavBarIsVisible="False">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="32,60,32,40" Spacing="0">
+
+            <!-- Back Button -->
+            <Label Text="&#60;"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   TextColor="Black"
+                   HorizontalOptions="Start"
+                   Margin="0,0,0,32">
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnBackClicked"/>
+                </Label.GestureRecognizers>
+            </Label>
+
+            <!-- Header -->
+            <Label Text="Hi, Register yourself"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   TextColor="Black"
+                   Margin="0,0,0,4"/>
+            <Label Text="Create an account"
+                   FontSize="14"
+                   TextColor="#888888"
+                   Margin="0,0,0,36"/>
+
+            <!-- Full Name -->
+            <Label Text="Full Name"
+                   FontSize="14"
+                   FontAttributes="Bold"
+                   TextColor="Black"
+                   Margin="0,0,0,6"/>
+            <Border StrokeThickness="1"
+                    Stroke="#DDDDDD"
+                    Margin="0,0,0,4"
+                    Padding="12,0">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"/>
+                </Border.StrokeShape>
+                <Entry x:Name="FullNameEntry"
+                       Placeholder="e.g. Juan Dela Cruz"
+                       PlaceholderColor="#AAAAAA"
+                       FontSize="14"
+                       TextColor="Black"
+                       BackgroundColor="Transparent"/>
+            </Border>
+            <Label x:Name="FullNameError"
+                   FontSize="11"
+                   TextColor="Red"
+                   IsVisible="False"
+                   Margin="0,0,0,12"/>
+
+            <!-- Username -->
+            <Label Text="Username"
+                   FontSize="14"
+                   FontAttributes="Bold"
+                   TextColor="Black"
+                   Margin="0,0,0,6"/>
+            <Border StrokeThickness="1"
+                    Stroke="#DDDDDD"
+                    Margin="0,0,0,4"
+                    Padding="12,0">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"/>
+                </Border.StrokeShape>
+                <Entry x:Name="UsernameEntry"
+                       Placeholder="Min. 4 characters, no spaces"
+                       PlaceholderColor="#AAAAAA"
+                       FontSize="14"
+                       TextColor="Black"
+                       BackgroundColor="Transparent"/>
+            </Border>
+            <Label x:Name="UsernameError"
+                   FontSize="11"
+                   TextColor="Red"
+                   IsVisible="False"
+                   Margin="0,0,0,12"/>
+
+            <!-- Email -->
+            <Label Text="Email"
+                   FontSize="14"
+                   FontAttributes="Bold"
+                   TextColor="Black"
+                   Margin="0,0,0,6"/>
+            <Border StrokeThickness="1"
+                    Stroke="#DDDDDD"
+                    Margin="0,0,0,4"
+                    Padding="12,0">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"/>
+                </Border.StrokeShape>
+                <Entry x:Name="EmailEntry"
+                       Placeholder="e.g. yourname@gmail.com"
+                       PlaceholderColor="#AAAAAA"
+                       FontSize="14"
+                       Keyboard="Email"
+                       TextColor="Black"
+                       BackgroundColor="Transparent"/>
+            </Border>
+            <Label x:Name="EmailError"
+                   FontSize="11"
+                   TextColor="Red"
+                   IsVisible="False"
+                   Margin="0,0,0,12"/>
+
+            <!-- Password -->
+            <Label Text="Password"
+                   FontSize="14"
+                   FontAttributes="Bold"
+                   TextColor="Black"
+                   Margin="0,0,0,6"/>
+            <Border StrokeThickness="1"
+                    Stroke="#DDDDDD"
+                    Margin="0,0,0,4"
+                    Padding="12,0,12,0">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"/>
+                </Border.StrokeShape>
+                <Grid ColumnDefinitions="*,24"
+                      VerticalOptions="Center"
+                      HeightRequest="48">
+                    <Entry x:Name="PasswordEntry"
+                           Grid.Column="0"
+                           Placeholder="Min. 6 characters"
+                           PlaceholderColor="#AAAAAA"
+                           FontSize="14"
+                           IsPassword="True"
+                           TextColor="Black"
+                           BackgroundColor="Transparent"
+                           VerticalOptions="Center"/>
+                    <Image x:Name="EyeToggleImage"
+                           Grid.Column="1"
+                           Source="eye_hide.png"
+                           WidthRequest="14"
+                           HeightRequest="14"
+                           Aspect="AspectFit"
+                           VerticalOptions="Center"
+                           HorizontalOptions="Center">
+                        <Image.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnTogglePassword"/>
+                        </Image.GestureRecognizers>
+                    </Image>
+                </Grid>
+            </Border>
+            <Label x:Name="PasswordError"
+                   FontSize="11"
+                   TextColor="Red"
+                   IsVisible="False"
+                   Margin="0,0,0,12"/>
+
+            <!-- Confirm Password -->
+            <Label Text="Confirm Password"
+                   FontSize="14"
+                   FontAttributes="Bold"
+                   TextColor="Black"
+                   Margin="0,0,0,6"/>
+            <Border StrokeThickness="1"
+                    Stroke="#DDDDDD"
+                    Margin="0,0,0,4"
+                    Padding="12,0,12,0">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"/>
+                </Border.StrokeShape>
+                <Grid ColumnDefinitions="*,24"
+                      VerticalOptions="Center"
+                      HeightRequest="48">
+                    <Entry x:Name="ConfirmPasswordEntry"
+                           Grid.Column="0"
+                           Placeholder="Re-enter your password"
+                           PlaceholderColor="#AAAAAA"
+                           FontSize="14"
+                           IsPassword="True"
+                           TextColor="Black"
+                           BackgroundColor="Transparent"
+                           VerticalOptions="Center"/>
+                    <Image x:Name="EyeToggleImage2"
+                           Grid.Column="1"
+                           Source="eye_hide.png"
+                           WidthRequest="14"
+                           HeightRequest="14"
+                           Aspect="AspectFit"
+                           VerticalOptions="Center"
+                           HorizontalOptions="Center">
+                        <Image.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnToggleConfirmPassword"/>
+                        </Image.GestureRecognizers>
+                    </Image>
+                </Grid>
+            </Border>
+            <Label x:Name="ConfirmPasswordError"
+                   FontSize="11"
+                   TextColor="Red"
+                   IsVisible="False"
+                   Margin="0,0,0,24"/>
+
+            <!-- Sign Up Button -->
+            <Button Text="Sign up"
+                    FontAttributes="Bold"
+                    FontSize="16"
+                    TextColor="White"
+                    BackgroundColor="#129CFF"
+                    CornerRadius="30"
+                    HeightRequest="54"
+                    Clicked="OnSignUpClicked"
+                    Margin="0,0,0,24"/>
+
+            <!-- Divider -->
+            <Grid ColumnDefinitions="*,Auto,*" Margin="0,0,0,24">
+                <BoxView Grid.Column="0"
+                         HeightRequest="1"
+                         BackgroundColor="#DDDDDD"
+                         VerticalOptions="Center"/>
+                <Label Grid.Column="1"
+                       Text="  Or continue with  "
+                       TextColor="#AAAAAA"
+                       FontSize="13"/>
+                <BoxView Grid.Column="2"
+                         HeightRequest="1"
+                         BackgroundColor="#DDDDDD"
+                         VerticalOptions="Center"/>
+            </Grid>
+
+            <!-- Google Sign Up -->
+            <Border StrokeThickness="1"
+                    Stroke="#DDDDDD"
+                    HeightRequest="54"
+                    Margin="0,0,0,32">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="30"/>
+                </Border.StrokeShape>
+                <Grid ColumnDefinitions="Auto,*" Padding="16,0">
+                    <Image Grid.Column="0"
+                           Source="google.png"
+                           WidthRequest="24"
+                           HeightRequest="24"
+                           Aspect="AspectFit"
+                           VerticalOptions="Center"/>
+                    <Label Grid.Column="1"
+                           Text="Continue with Google"
+                           FontSize="15"
+                           TextColor="Black"
+                           HorizontalOptions="Center"
+                           VerticalOptions="Center">
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnGoogleSignUpClicked"/>
+                        </Label.GestureRecognizers>
+                    </Label>
+                </Grid>
+            </Border>
+
+            <!-- Already have an account -->
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="4">
+                <Label Text="Already have an account?"
+                       FontSize="14"
+                       TextColor="#888888"/>
+                <Label Text="Sign In"
+                       FontSize="14"
+                       FontAttributes="Bold"
+                       TextColor="#129CFF">
+                    <Label.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnSignInTapped"/>
+                    </Label.GestureRecognizers>
+                </Label>
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Carwasa.VerifyingModal"
+             BackgroundColor="Transparent"
+             Shell.NavBarIsVisible="False">
+
+    <Grid>
+        <BoxView Color="#80000000" />
+
+        <Border BackgroundColor="White"
+                StrokeShape="RoundRectangle 20"
+                Stroke="Transparent"
+                Padding="40"
+                Margin="24,0"
+                VerticalOptions="Center"
+                HorizontalOptions="Fill">
+
+            <VerticalStackLayout Spacing="24" HorizontalOptions="Center">
+
+                <ActivityIndicator IsRunning="True"
+                                   Color="#2196F3"
+                                   HeightRequest="64"
+                                   WidthRequest="64"
+                                   HorizontalOptions="Center"/>
+
+                <Label Text="Checking your code, please wait..."
+                       FontSize="14"
+                       HorizontalTextAlignment="Center"
+                       TextColor="#333333"/>
+
+            </VerticalStackLayout>
+        </Border>
+    </Grid>
+</ContentPage>

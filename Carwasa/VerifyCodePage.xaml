@@ -1,0 +1,141 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Carwasa.VerifyCodePage"
+             BackgroundColor="White"
+             Shell.NavBarIsVisible="False">
+
+    <Grid>
+        <!-- Main Content -->
+        <VerticalStackLayout Padding="32,60,32,40" Spacing="0">
+
+            <!-- Back Button -->
+            <Label Text="&#60;"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   TextColor="Black"
+                   HorizontalOptions="Start"
+                   Margin="0,0,0,24">
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnBackClicked"/>
+                </Label.GestureRecognizers>
+            </Label>
+
+            <!-- Header -->
+            <Label Text="Verify Code"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   TextColor="Black"
+                   Margin="0,0,0,4"/>
+            <Label Text="Please input the verification code to proceed."
+                   FontSize="14"
+                   TextColor="#888888"
+                   Margin="0,0,0,48"/>
+
+            <!-- 6-Digit Code Boxes -->
+            <HorizontalStackLayout HorizontalOptions="Center"
+                                   Spacing="10"
+                                   Margin="0,0,0,48">
+
+                <Border StrokeThickness="1" Stroke="#DDDDDD" BackgroundColor="#F5F5F5"
+                        WidthRequest="50" HeightRequest="58">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="12"/>
+                    </Border.StrokeShape>
+                    <Entry x:Name="Code1" MaxLength="1" Keyboard="Numeric"
+                           FontSize="22" FontAttributes="Bold" TextColor="Black"
+                           HorizontalTextAlignment="Center" VerticalOptions="Center"
+                           BackgroundColor="Transparent" TextChanged="OnCodeChanged"/>
+                </Border>
+
+                <Border StrokeThickness="1" Stroke="#DDDDDD" BackgroundColor="#F5F5F5"
+                        WidthRequest="50" HeightRequest="58">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="12"/>
+                    </Border.StrokeShape>
+                    <Entry x:Name="Code2" MaxLength="1" Keyboard="Numeric"
+                           FontSize="22" FontAttributes="Bold" TextColor="Black"
+                           HorizontalTextAlignment="Center" VerticalOptions="Center"
+                           BackgroundColor="Transparent" TextChanged="OnCodeChanged"/>
+                </Border>
+
+                <Border StrokeThickness="1" Stroke="#DDDDDD" BackgroundColor="#F5F5F5"
+                        WidthRequest="50" HeightRequest="58">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="12"/>
+                    </Border.StrokeShape>
+                    <Entry x:Name="Code3" MaxLength="1" Keyboard="Numeric"
+                           FontSize="22" FontAttributes="Bold" TextColor="Black"
+                           HorizontalTextAlignment="Center" VerticalOptions="Center"
+                           BackgroundColor="Transparent" TextChanged="OnCodeChanged"/>
+                </Border>
+
+                <Border StrokeThickness="1" Stroke="#DDDDDD" BackgroundColor="#F5F5F5"
+                        WidthRequest="50" HeightRequest="58">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="12"/>
+                    </Border.StrokeShape>
+                    <Entry x:Name="Code4" MaxLength="1" Keyboard="Numeric"
+                           FontSize="22" FontAttributes="Bold" TextColor="Black"
+                           HorizontalTextAlignment="Center" VerticalOptions="Center"
+                           BackgroundColor="Transparent" TextChanged="OnCodeChanged"/>
+                </Border>
+
+                <Border StrokeThickness="1" Stroke="#DDDDDD" BackgroundColor="#F5F5F5"
+                        WidthRequest="50" HeightRequest="58">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="12"/>
+                    </Border.StrokeShape>
+                    <Entry x:Name="Code5" MaxLength="1" Keyboard="Numeric"
+                           FontSize="22" FontAttributes="Bold" TextColor="Black"
+                           HorizontalTextAlignment="Center" VerticalOptions="Center"
+                           BackgroundColor="Transparent" TextChanged="OnCodeChanged"/>
+                </Border>
+
+                <Border StrokeThickness="1" Stroke="#DDDDDD" BackgroundColor="#F5F5F5"
+                        WidthRequest="50" HeightRequest="58">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="12"/>
+                    </Border.StrokeShape>
+                    <Entry x:Name="Code6" MaxLength="1" Keyboard="Numeric"
+                           FontSize="22" FontAttributes="Bold" TextColor="Black"
+                           HorizontalTextAlignment="Center" VerticalOptions="Center"
+                           BackgroundColor="Transparent" TextChanged="OnCodeChanged"/>
+                </Border>
+
+            </HorizontalStackLayout>
+
+            <!-- Verify Button -->
+            <Button x:Name="VerifyButton"
+                    Text="Verify"
+                    FontAttributes="Bold"
+                    FontSize="16"
+                    TextColor="White"
+                    BackgroundColor="#129CFF"
+                    CornerRadius="30"
+                    HeightRequest="54"
+                    Clicked="OnVerifyClicked"/>
+
+        </VerticalStackLayout>
+
+        <!-- Loading Overlay -->
+        <Grid x:Name="LoadingOverlay"
+              IsVisible="False"
+              BackgroundColor="#80FFFFFF">
+            <VerticalStackLayout HorizontalOptions="Center"
+                                 VerticalOptions="Center"
+                                 Spacing="16">
+                <ActivityIndicator x:Name="LoadingSpinner"
+                                   IsRunning="False"
+                                   Color="#129CFF"
+                                   WidthRequest="50"
+                                   HeightRequest="50"/>
+                <Label Text="Verifying your code...."
+                       FontSize="14"
+                       TextColor="#129CFF"
+                       HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+        </Grid>
+
+    </Grid>
+</ContentPage>

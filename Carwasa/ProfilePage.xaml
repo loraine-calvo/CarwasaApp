@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Carwasa.ProfilePage"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="White">
+
+    <Grid x:Name="RootGrid" RowDefinitions="Auto, *, Auto" BackgroundColor="White">
+
+        <!-- HEADER -->
+        <Border Grid.Row="0"
+                BackgroundColor="#00AEEF"
+                HeightRequest="110"
+                StrokeThickness="0"
+                StrokeShape="RoundRectangle 0,0,30,30">
+            <Grid ColumnDefinitions="Auto, *, Auto"
+                  Padding="20,40,20,10"
+                  VerticalOptions="Fill">
+
+                <Label Grid.Column="0"
+                       Text="‹"
+                       TextColor="White"
+                       FontSize="36"
+                       FontAttributes="Bold"
+                       VerticalOptions="Center"
+                       HorizontalOptions="Start"
+                       Margin="0,-4,0,0">
+                    <Label.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnBackClicked"/>
+                    </Label.GestureRecognizers>
+                </Label>
+
+                <Label Grid.Column="1"
+                       Text="Profile"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"
+                       TextColor="White"
+                       FontSize="22"
+                       FontAttributes="Bold"/>
+
+                <VerticalStackLayout Grid.Column="2"
+                                     VerticalOptions="Center"
+                                     HorizontalOptions="End"
+                                     Spacing="5">
+                    <BoxView WidthRequest="25" HeightRequest="3" Color="White" CornerRadius="2"/>
+                    <BoxView WidthRequest="25" HeightRequest="3" Color="White" CornerRadius="2"/>
+                    <BoxView WidthRequest="25" HeightRequest="3" Color="White" CornerRadius="2"/>
+                    <VerticalStackLayout.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnMenuTapped"/>
+                    </VerticalStackLayout.GestureRecognizers>
+                </VerticalStackLayout>
+
+            </Grid>
+        </Border>
+
+        <!-- SCROLLABLE CONTENT -->
+        <ScrollView Grid.Row="1" BackgroundColor="White">
+            <VerticalStackLayout Spacing="14" BackgroundColor="White" Padding="16,16,16,8">
+
+                <!-- Profile Card -->
+                <Frame CornerRadius="14"
+                       BorderColor="#129CFF"
+                       BackgroundColor="White"
+                       Padding="14,12"
+                       HasShadow="False">
+                    <VerticalStackLayout Spacing="10">
+
+                        <!-- Avatar + Name Row -->
+                        <Grid ColumnDefinitions="80, *" ColumnSpacing="12">
+                            <Border Grid.Column="0"
+                                    StrokeShape="Ellipse"
+                                    StrokeThickness="0"
+                                    BackgroundColor="#00AEEF"
+                                    HeightRequest="72"
+                                    WidthRequest="72"
+                                    HorizontalOptions="Start"
+                                    VerticalOptions="Center"/>
+
+                            <Label Grid.Column="1"
+                                   x:Name="LabelFullName"
+                                   Text="John Nicoleden V. Francisco"
+                                   FontSize="17"
+                                   FontAttributes="Bold"
+                                   TextColor="#111111"
+                                   LineBreakMode="WordWrap"
+                                   VerticalOptions="Center"/>
+                        </Grid>
+
+                        <!-- Thin divider -->
+                        <BoxView HeightRequest="1"
+                                 BackgroundColor="#CCCCCC"
+                                 Margin="0,2"/>
+
+                        <!-- Account number + Edit button -->
+                        <Grid ColumnDefinitions="*, Auto" VerticalOptions="Center">
+                            <Label Grid.Column="0"
+                                   x:Name="LabelAccountInfo"
+                                   Text="Active Account  - WTR-1234567"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="#111111"
+                                   VerticalOptions="Center"/>
+
+                            <Frame Grid.Column="1"
+                                   CornerRadius="30"
+                                   BackgroundColor="#129CFF"
+                                   BorderColor="#129CFF"
+                                   Padding="20,10"
+                                   HasShadow="False"
+                                   VerticalOptions="Center">
+                                <Label Text="Edit Profile"
+                                       TextColor="White"
+                                       FontSize="13"
+                                       FontAttributes="Bold"
+                                       HorizontalOptions="Center"
+                                       VerticalOptions="Center">
+                                    <Label.GestureRecognizers>
+                                        <TapGestureRecognizer Tapped="OnEditProfileTapped"/>
+                                    </Label.GestureRecognizers>
+                                </Label>
+                            </Frame>
+                        </Grid>
+
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- CONTACT INFORMATION -->
+                <Label Text="Contact Information"
+                       FontSize="19"
+                       FontAttributes="Bold"
+                       TextColor="#111111"
+                       Margin="2,6,0,2"/>
+
+                <!-- Email Address -->
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Email Address"
+                           FontSize="12"
+                           TextColor="#444444"
+                           Margin="2,0,0,0"/>
+                    <Frame CornerRadius="10"
+                           BorderColor="#129CFF"
+                           BackgroundColor="White"
+                           Padding="14,13"
+                           HasShadow="False">
+                        <Label x:Name="LabelEmail"
+                               Text="francisconicole068@gmail.com"
+                               FontSize="14"
+                               TextColor="#111111"/>
+                    </Frame>
+                </VerticalStackLayout>
+
+                <!-- Contact Number -->
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Contact Number"
+                           FontSize="12"
+                           TextColor="#444444"
+                           Margin="2,0,0,0"/>
+                    <Frame CornerRadius="10"
+                           BorderColor="#129CFF"
+                           BackgroundColor="White"
+                           Padding="14,13"
+                           HasShadow="False">
+                        <Label x:Name="LabelContactNumber"
+                               Text="09484393434"
+                               FontSize="14"
+                               TextColor="#111111"/>
+                    </Frame>
+                </VerticalStackLayout>
+
+                <!-- HOME ADDRESS -->
+                <Label Text="Home Address"
+                       FontSize="19"
+                       FontAttributes="Bold"
+                       TextColor="#111111"
+                       Margin="2,6,0,2"/>
+
+                <!-- Barangay/Sitio -->
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Barangay/Sitio"
+                           FontSize="12"
+                           TextColor="#444444"
+                           Margin="2,0,0,0"/>
+                    <Frame CornerRadius="10"
+                           BorderColor="#129CFF"
+                           BackgroundColor="White"
+                           Padding="14,13"
+                           HasShadow="False">
+                        <Label x:Name="LabelBarangay"
+                               Text="Casay"
+                               FontSize="14"
+                               TextColor="#111111"/>
+                    </Frame>
+                </VerticalStackLayout>
+
+                <!-- Municipality -->
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Municipality"
+                           FontSize="12"
+                           TextColor="#444444"
+                           Margin="2,0,0,0"/>
+                    <Frame CornerRadius="10"
+                           BorderColor="#129CFF"
+                           BackgroundColor="White"
+                           Padding="14,13"
+                           HasShadow="False">
+                        <Label x:Name="LabelMunicipality"
+                               Text="Dalaguete"
+                               FontSize="14"
+                               TextColor="#111111"/>
+                    </Frame>
+                </VerticalStackLayout>
+
+                <!-- City/Province -->
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="City/Province"
+                           FontSize="12"
+                           TextColor="#444444"
+                           Margin="2,0,0,0"/>
+                    <Frame CornerRadius="10"
+                           BorderColor="#129CFF"
+                           BackgroundColor="White"
+                           Padding="14,13"
+                           HasShadow="False">
+                        <Label x:Name="LabelCity"
+                               Text="Cebu"
+                               FontSize="14"
+                               TextColor="#111111"/>
+                    </Frame>
+                </VerticalStackLayout>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- BOTTOM TAB BAR -->
+        <Border Grid.Row="2"
+                HeightRequest="70"
+                BackgroundColor="White"
+                StrokeThickness="1"
+                Stroke="#EEEEEE">
+            <Grid ColumnDefinitions="*, *, *, *">
+
+                <VerticalStackLayout Grid.Column="0" VerticalOptions="Center" HorizontalOptions="Center" Spacing="3" Padding="0,8">
+                    <Image Source="ic_home.png" HeightRequest="24" WidthRequest="24" HorizontalOptions="Center"/>
+                    <Label x:Name="LabelHome" Text="Home" HorizontalOptions="Center" TextColor="#888888" FontSize="10"/>
+                    <VerticalStackLayout.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnTabTapped" CommandParameter="Home"/>
+                    </VerticalStackLayout.GestureRecognizers>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Grid.Column="1" VerticalOptions="Center" HorizontalOptions="Center" Spacing="3" Padding="0,8">
+                    <Image Source="ic_usage.png" HeightRequest="24" WidthRequest="24" HorizontalOptions="Center"/>
+                    <Label x:Name="LabelUsage" Text="Usage" HorizontalOptions="Center" TextColor="#888888" FontSize="10"/>
+                    <VerticalStackLayout.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnTabTapped" CommandParameter="Usage"/>
+                    </VerticalStackLayout.GestureRecognizers>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Grid.Column="2" VerticalOptions="Center" HorizontalOptions="Center" Spacing="3" Padding="0,8">
+                    <Image Source="ic_history.png" HeightRequest="24" WidthRequest="24" HorizontalOptions="Center"/>
+                    <Label x:Name="LabelHistory" Text="History" HorizontalOptions="Center" TextColor="#888888" FontSize="10"/>
+                    <VerticalStackLayout.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnTabTapped" CommandParameter="History"/>
+                    </VerticalStackLayout.GestureRecognizers>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Grid.Column="3" VerticalOptions="Center" HorizontalOptions="Center" Spacing="3" Padding="0,8">
+                    <Image Source="ic_services.png" HeightRequest="24" WidthRequest="24" HorizontalOptions="Center"/>
+                    <Label x:Name="LabelServices" Text="Services" HorizontalOptions="Center" TextColor="#888888" FontSize="10"/>
+                    <VerticalStackLayout.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnTabTapped" CommandParameter="Services"/>
+                    </VerticalStackLayout.GestureRecognizers>
+                </VerticalStackLayout>
+
+            </Grid>
+        </Border>
+
+        <!-- FLYOUT OVERLAY -->
+        <Grid x:Name="FlyoutOverlay"
+              Grid.Row="0" Grid.RowSpan="3"
+              IsVisible="False">
+
+            <BoxView BackgroundColor="#80000000">
+                <BoxView.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnOverlayTapped"/>
+                </BoxView.GestureRecognizers>
+            </BoxView>
+
+            <Border x:Name="FlyoutPanel"
+                    BackgroundColor="White"
+                    StrokeThickness="0"
+                    StrokeShape="RoundRectangle 20,0,0,20"
+                    HorizontalOptions="End"
+                    WidthRequest="270"
+                    TranslationX="270">
+
+                <VerticalStackLayout Padding="25,60,25,40" Spacing="0">
+
+                    <Border StrokeShape="Ellipse"
+                            StrokeThickness="0"
+                            BackgroundColor="#00AEEF"
+                            HeightRequest="80"
+                            WidthRequest="80"
+                            HorizontalOptions="Center"/>
+
+                    <Label x:Name="FlyoutUserNameLabel"
+                           Text=""
+                           FontAttributes="Bold"
+                           FontSize="16"
+                           TextColor="#111111"
+                           HorizontalOptions="Center"
+                           HorizontalTextAlignment="Center"
+                           Margin="0,16,0,4"/>
+
+                    <Label Text="View Profile"
+                           FontSize="13"
+                           TextColor="#00AEEF"
+                           HorizontalOptions="Center"
+                           Margin="0,0,0,24">
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnViewProfileTapped"/>
+                        </Label.GestureRecognizers>
+                    </Label>
+
+                    <BoxView HeightRequest="1" BackgroundColor="#E0E0E0" Margin="0,0,0,8"/>
+
+                    <Grid ColumnDefinitions="32, *" Padding="4,16" ColumnSpacing="14">
+                        <Image Grid.Column="0" Source="ic_settings.png" HeightRequest="22" WidthRequest="22" VerticalOptions="Center"/>
+                        <Label Grid.Column="1" Text="Settings" FontSize="15" TextColor="#222222" VerticalOptions="Center"/>
+                        <Grid.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnFlyoutSettingsTapped"/>
+                        </Grid.GestureRecognizers>
+                    </Grid>
+
+                    <BoxView HeightRequest="1" BackgroundColor="#F0F0F0" Margin="4,0"/>
+
+                    <Grid ColumnDefinitions="32, *" Padding="4,16" ColumnSpacing="14">
+                        <Image Grid.Column="0" Source="ic_logout.png" HeightRequest="22" WidthRequest="22" VerticalOptions="Center"/>
+                        <Label Grid.Column="1" Text="Logout" FontSize="15" TextColor="#E53935" VerticalOptions="Center"/>
+                        <Grid.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnLogoutTapped"/>
+                        </Grid.GestureRecognizers>
+                    </Grid>
+
+                </VerticalStackLayout>
+            </Border>
+        </Grid>
+
+        <!-- LOGOUT DIALOG -->
+        <Grid x:Name="LogoutDialog"
+              Grid.Row="0" Grid.RowSpan="3"
+              IsVisible="False"
+              BackgroundColor="#80000000">
+
+            <Frame CornerRadius="20"
+                   BackgroundColor="White"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"
+                   Padding="28,24"
+                   WidthRequest="300"
+                   HasShadow="False">
+                <VerticalStackLayout Spacing="22">
+                    <Label Text="Are you sure you want to logout?"
+                           FontSize="16"
+                           TextColor="#333333"
+                           HorizontalOptions="Center"
+                           HorizontalTextAlignment="Center"/>
+                    <Grid ColumnDefinitions="*, *" ColumnSpacing="12">
+                        <Button Grid.Column="0"
+                                Text="Cancel"
+                                BackgroundColor="Transparent"
+                                TextColor="#129CFF"
+                                BorderColor="#129CFF"
+                                BorderWidth="1.5"
+                                CornerRadius="20"
+                                HeightRequest="44"
+                                FontAttributes="Bold"
+                                Clicked="OnLogoutCancelTapped"/>
+                        <Button Grid.Column="1"
+                                Text="Continue"
+                                BackgroundColor="#129CFF"
+                                TextColor="White"
+                                CornerRadius="20"
+                                HeightRequest="44"
+                                FontAttributes="Bold"
+                                Clicked="OnLogoutContinueTapped"/>
+                    </Grid>
+                </VerticalStackLayout>
+            </Frame>
+        </Grid>
+
+    </Grid>
+</ContentPage>
